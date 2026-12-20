@@ -3656,5 +3656,13 @@
     "category": "Image Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "Spacebar Clicker Hub",
+    "url": "https://spacebarclickerhub.com/",
+    "description": "Free online spacebar speed test with 1 to 60 second runs, presses-per-second scoring, speed ratings and benchmarks, no sign-up.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
   }
 ]
